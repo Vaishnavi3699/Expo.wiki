@@ -1,0 +1,8 @@
+|SI.NO.|ELECTRONIC COMPONENTS|MECHANICALCOMPONENTS|MECHANISM/PRINCIPLE|
+|-----|----------------------|--------------------|-------------------|
+|1|Control panel|Dip tank|The control panel can be used to regulate the temperature, flow rate, and other parameters of the liquid in the dip tank. This allows for precise control over the treatment or coating process, which can result in consistent and high-quality results|
+|2|BLDC Motor|Rotor|When an electrical current is applied to the windings, a magnetic field is generated in the stator. This magnetic field interacts with the magnetic field of the rotor, causing the rotor to rotate.|
+|3|H-bridge motor drive|toggle switches|When the toggle switch is ON, the H-bridge circuit is powered, and the four switches are used to control the direction and speed of the motor. When the toggle switch is OFF, the H-bridge circuit is disabled, and the motor stops spinning|
+|4|PTFE|Bearings| PTFE is commonly used in bearings due to its low coefficient of friction, which makes it ideal for use in high-speed and high-load applications|
+|5|DC motor|Armature|The armature is a set of wire coils that are connected to the commutator and rotate with the rotor. When an electrical current is passed through the armature, it interacts with the magnetic field created by the field windings to produce torque and rotate the rotor.|
+                                      
